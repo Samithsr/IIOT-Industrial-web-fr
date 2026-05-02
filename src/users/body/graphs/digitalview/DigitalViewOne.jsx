@@ -22,7 +22,7 @@ const DigitalViewOne = ({ topic, minValue = 0, maxValue = 100, ticks = 5 }) => {
   );
 
   useEffect(() => {
-    const socket = io("http://3.110.85.232:4000", { transports: ["websocket",'polling'] });
+    const socket = io("http://13.206.135.148:4000", { transports: ["websocket",'polling'] });
 
     socket.emit("subscribeToTopic", topic);
 

@@ -14,7 +14,7 @@ const Type1 = ({
   const [emoji, setEmoji] = useState("❄️");
 
   useEffect(() => {
-    const socket = io("http://3.110.85.232:4000", {
+    const socket = io("http://13.206.135.148:4000", {
       // path: "/socket.io/",
       transports: ["websocket"],
       secure: true,

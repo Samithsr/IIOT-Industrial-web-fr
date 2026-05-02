@@ -116,7 +116,7 @@ const DualGraphPlot = ({ topic1, topic2, topic3, topic4, topic5, height, width }
     //   path: "/socket.io/",  
     //   transports: ["websocket", "polling"],
     // });
-    const socket = io("http://3.110.85.232:4000", {
+    const socket = io("http://13.206.135.148:4000", {
       path: "/socket.io/",  
       transports: ["websocket", "polling"],
     });
